@@ -16,6 +16,22 @@
         ],
         "limitSymbolsToIncludedHeaders": true
       }
+    },
+    {
+      "name": "ESP-IDF v6.0 (esp32s3)",
+      "compileCommands": "${workspaceFolder}/ESP32S3/build/compile_commands.json",
+      "compilerPath": "/home/keq/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc",
+      "cStandard": "gnu23",
+      "cppStandard": "gnu++26",
+      "intelliSenseMode": "linux-gcc-arm",
+      "browse": {
+        "path": [
+          "${workspaceFolder}/ESP32S3/main",
+          "${workspaceFolder}/ESP32S3/components",
+          "${workspaceFolder}/ESP32S3/managed_components"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
     }
   ]
 }

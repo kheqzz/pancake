@@ -1,0 +1,10 @@
+{
+    "idf.espIdfPath": "/home/keq/esp/esp-idf",
+    "idf.toolsPath": "/home/keq/.espressif",
+    "idf.pythonInstallPath": "/home/keq/.espressif/python_env/idf6.0_py3.12_env/bin/python",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.flashType": "UART",
+    "idf.target": "esp32s3"
+}
